@@ -3,3 +3,5 @@
 [Functional Requirements](https://github.com/cgirlamo/Foodie-app/wiki/Functional-Requirements)
 
 [Non-Functional Requirements](https://github.com/cgirlamo/Foodie-app/wiki/Non-Functional-Requirements)
+
+[Use-Case Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Use-Case-Diagram)
