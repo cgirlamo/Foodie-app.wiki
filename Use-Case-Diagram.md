@@ -1,0 +1,1 @@
+<img src ='https://raw.githubusercontent.com/cgirlamo/Foodie-app/main/pics/Use-Case.png' width = "75%" height = "75%"/>
