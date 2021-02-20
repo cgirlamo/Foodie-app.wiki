@@ -6,4 +6,4 @@
 
 [Use-Case Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Use-Case-Diagram)
 
-[Improved Use-Case Diagram]
+[Improved Use-Case Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Use-Case-Diagram)
