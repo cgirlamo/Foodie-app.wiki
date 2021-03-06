@@ -14,4 +14,5 @@
 |10| Users should be able to message other users for advice privately|Low|Extends on Follow|
 |11| Users should be able to post videos of themselves cooking their recipes|Medium|Extends on Post|
 |12| Post|High|None|
+|13|Login|High|None|
 
