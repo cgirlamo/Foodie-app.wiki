@@ -10,6 +10,6 @@
 
 [Registration Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Registration-Sequence-Diagram)
 
-[Login Sequence Diagram]
+[Login Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Login-Sequence-Diagram)
 
 [Food Search Sequence Diagram]
