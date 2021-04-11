@@ -8,7 +8,7 @@
 
 [Improved Use-Case Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Improved-Use-Case-Diagram)
 
-[Registration Sequence Diagram]
+[Registration Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram]
 
