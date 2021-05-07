@@ -18,11 +18,13 @@
 [Post Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Post-Sequence-Diagram)
 Post sequence diagram will also handle Functional Requirements:
 * "6." Users posting pictures of their food
-* 4. Users should be able to post personal recipes
-* 3. Users should be able to post reviews 
-* 11. Users should be able to post videos of themselves
+* "4." Users should be able to post personal recipes
+* "3." Users should be able to post reviews 
+* "11." Users should be able to post videos of themselves
 
 
 [Search Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Search-Sequence-Diagram)
+Search sequence diagram will also handle Functional Requirements:
+* "8." users should be able to filter searches 
 
 [Take Payment Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Take-Payment-Sequence-Diagram)
