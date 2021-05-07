@@ -12,3 +12,15 @@
 [Login Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Login-Sequence-Diagram)
 
 [Food Search Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Food-Search-Sequence-Diagram)
+
+[Follow Request Sequence Diagram]()
+
+[Join Groups Sequence Diagram]()
+
+[Post Sequence Diagram]()
+
+[Register Sequence Diagram]()
+
+[Search Sequence Diagram]()
+
+[Take Payment Sequence Diagram]()
