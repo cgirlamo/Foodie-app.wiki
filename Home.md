@@ -18,6 +18,6 @@
 [Post Sequence Diagram]()
 
 
-[Search Sequence Diagram]()
+[Search Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Search-Sequence-Diagram)
 
 [Take Payment Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Take-Payment-Sequence-Diagram)
