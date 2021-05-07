@@ -20,4 +20,4 @@
 
 [Search Sequence Diagram]()
 
-[Take Payment Sequence Diagram]()
+[Take Payment Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Take-Payment-Sequence-Diagram)
