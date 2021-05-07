@@ -15,7 +15,7 @@
 
 [Follow Request Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Follow-Request)
 
-[Join Groups Sequence Diagram]()
+[Join Groups Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Join-Groups-Sequence-Diagram)
 
 [Post Sequence Diagram]()
 
