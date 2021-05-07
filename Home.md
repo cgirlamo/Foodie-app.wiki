@@ -15,7 +15,7 @@
 
 [Join Groups Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Join-Groups-Sequence-Diagram)
 
-[Post Sequence Diagram]()
+[Post Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Post-Sequence-Diagram)
 
 
 [Search Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Search-Sequence-Diagram)
