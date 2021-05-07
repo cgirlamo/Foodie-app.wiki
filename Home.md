@@ -17,7 +17,6 @@
 
 [Post Sequence Diagram]()
 
-[Register Sequence Diagram]()
 
 [Search Sequence Diagram]()
 
