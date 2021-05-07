@@ -29,4 +29,4 @@ Search sequence diagram will also handle Functional Requirements:
 
 [Take Payment Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Take-Payment-Sequence-Diagram)
 
-[Save Recipe Sequence Diagram]()
+[Save Recipe Sequence Diagram](https://github.com/cgirlamo/Foodie-app/wiki/Save-Recipe-Sequence-Diagram)
